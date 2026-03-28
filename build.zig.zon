@@ -1,0 +1,17 @@
+.{
+    .name = .zdraw,
+    .version = "0.0.0",
+    .fingerprint = 0x24f66d60b06a5017,
+    .minimum_zig_version = "0.16.0-dev.3006+94355f192",
+    .dependencies = .{
+        .glfw = .{
+            .url = "git+https://github.com/glfw/glfw.git?ref=3.4#7b6aead9fb88b3623e3b3725ebb42670cbe4c579",
+            .hash = "N-V-__8AAKE_TAAJO1RHyQ6MPZFPLLCAyHNu7iYXh7n1KEfH",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
